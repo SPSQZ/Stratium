@@ -1,13 +1,8 @@
 <div align="center">
 
-# Stratium — AI Strategic Boardroom & Corporate Finance Platform
+<h1>Stratium — AI Strategic Boardroom &amp; Corporate Finance Platform</h1>
 
-<<<<<<< HEAD
-**An AI-powered strategic boardroom assistant and human-governed corporate treasury platform connecting company intelligence, conflict analysis, 3-scenario planning, payroll, and live PayPal execution in one unified relational database.**
-=======
-live link - https://stratium-hcnx.onrender.com/
-**Stratium** is an AI-powered Strategic Boardroom Assistant and Corporate Financial Management Platform built for the hackathon central workflow:
->>>>>>> f3339b04da26d88630525f0c1ec74d2c617287e2
+<p><strong>An AI-powered strategic boardroom assistant and human-governed corporate treasury platform connecting company intelligence, conflict analysis, 3-scenario planning, payroll, and live PayPal execution in one unified relational database.</strong></p>
 
 <p>
   <a href="https://stratium-hcnx.onrender.com">
@@ -42,9 +37,9 @@ live link - https://stratium-hcnx.onrender.com/
   <a href="#demo-walkthrough--verification">Testing &amp; Demo</a>
 </p>
 
-> **Live Deployment Note:** Hosted on Render Free Tier at [`stratium-hcnx.onrender.com`](https://stratium-hcnx.onrender.com) (initial cold wake-up can take ~30–50s, after which the pre-seeded workspace resets cleanly on container sleep).
-
 </div>
+
+> **Live Deployment:** [`https://stratium-hcnx.onrender.com`](https://stratium-hcnx.onrender.com) — Hosted on Render Free Tier (initial cold wake-up can take ~30–50s).
 
 ---
 
@@ -65,13 +60,13 @@ Leadership teams rarely fail from a lack of spreadsheets — they fail when **st
 
 ```mermaid
 flowchart LR
-  A["1. Company Data & Docs<br/>(PDF / CSV / XLSX / Manual)"] --> B["2. Company Intelligence<br/>(RBAC-Scoped Knowledge)"]
-  B --> C["3. AI Boardroom<br/>(5-Tool Conflict Analysis)"]
-  C --> D["4. Strategic Planning<br/>(3-Scenario Calculator)"]
-  D --> E["5. Decision Memory<br/>(Auto Budgets & Tranches)"]
-  E --> F["6. Financial Calendar<br/>(Past, Due & Payroll)"]
-  F --> G["7. Human Approvals<br/>(Dual-Control Chain)"]
-  G --> H["8. PayPal Execution<br/>(Sandbox Checkout & Capture)"]
+  A["1. Company Data (PDF / CSV / XLSX)"] --> B["2. Company Intelligence (RBAC)"]
+  B --> C["3. AI Boardroom (5-Tool Analysis)"]
+  C --> D["4. Strategic Planning (3 Scenarios)"]
+  D --> E["5. Decision Memory (Auto Budgets)"]
+  E --> F["6. Financial Calendar (Cash & Payroll)"]
+  F --> G["7. Human Approvals (Dual Control)"]
+  G --> H["8. PayPal Execution (Orders & Capture)"]
   H --> B
 ```
 
