@@ -8,9 +8,6 @@
   <a href="https://stratium-hcnx.onrender.com">
     <img src="https://img.shields.io/badge/Live%20Demo-Stratium%20UI-16A34A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo UI" />
   </a>
-  <a href="https://github.com/SPSQZ/Stratium">
-    <img src="https://img.shields.io/badge/GitHub-SPSQZ%2FStratium-202938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
-  </a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-315B7D?style=for-the-badge" alt="MIT License" />
   </a>
