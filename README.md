@@ -2,7 +2,12 @@
 
 # Stratium — AI Strategic Boardroom & Corporate Finance Platform
 
+<<<<<<< HEAD
 **An AI-powered strategic boardroom assistant and human-governed corporate treasury platform connecting company intelligence, conflict analysis, 3-scenario planning, payroll, and live PayPal execution in one unified relational database.**
+=======
+live link - https://stratium-hcnx.onrender.com/
+**Stratium** is an AI-powered Strategic Boardroom Assistant and Corporate Financial Management Platform built for the hackathon central workflow:
+>>>>>>> f3339b04da26d88630525f0c1ec74d2c617287e2
 
 <p>
   <a href="https://stratium-hcnx.onrender.com">
